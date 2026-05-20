@@ -1,0 +1,6 @@
+{
+  "name": "OmniBase AI | 行业通用AI应用基座",
+  "description": "全行业通用、低侵入、可快速集成的企业级AI应用基座，提供数据采集、治理、情报分析、知识沉淀及多智能体作业能力。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
